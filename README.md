@@ -1,6 +1,6 @@
 # Two upper bounds for mixed cages with two edges per vertex
 
-Author: whiteshade15. 25 December 2026.
+Author: Cyrus White (whiteshade15). 25 December 2026.
 
 **How this was made.** The constructions, the proofs and the program were produced with Claude (Anthropic), an AI system. The proofs were re-read by a second AI session. No human expert has reviewed them yet. Corrections are welcome: please open an issue.
 
