@@ -69,6 +69,10 @@ Not new: n(2,2,5) = 19 was known, and Theorem A recovers it. None of the new val
 
 `python3 verify.py` (standard library only) builds the graphs of both theorems, including every row of the table. For each one it checks the order, the degrees, the absence of multiple edges and 2-cycles, and the exact girth by breadth-first search.
 
+## Girth 4
+
+A separate note, [GIRTH4.md](GIRTH4.md), gives an exact value: n(2z−3, z, 4) = 8z − 6 for every z ≥ 3. It is a short consequence of results in [2] and [6] and a parity remark; the lower bound relies on [2], an arXiv preprint. Its program is `verify_girth4.py`.
+
 ## Prior work
 
 I looked for these two bounds in the literature and in web searches, and did not find them. I read the theorems of [1] and [3], the tables of [2], the full text of [4] and [6], and about three quarters of [7]. For [5], I relied on the summary in [2]. Pointers to earlier results are welcome.
